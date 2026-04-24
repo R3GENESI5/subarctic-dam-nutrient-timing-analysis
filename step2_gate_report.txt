@@ -1,0 +1,65 @@
+================================================================================
+TEST 1 — WATER FLOW SEASONAL SHIFT  (daily discharge, 1936-2025)
+================================================================================
+
+river      period               n_yrs  winter frac  spring frac  summer frac
+--------------------------------------------------------------------------------
+Yenisey    pre-1967                26        0.084        0.520        0.298
+Yenisey    1967-1977                3        0.101        0.511        0.295
+Yenisey    post-1978               45        0.152        0.487        0.252
+Yenisey    ArcticGRO era           23        0.157        0.471        0.255
+Lena       pre-1967                29        0.043        0.403        0.464
+Lena       1967-1977               11        0.042        0.409        0.462
+Lena       post-1978               47        0.062        0.407        0.437
+Lena       ArcticGRO era           22        0.066        0.400        0.433
+Ob         pre-1967                30        0.109        0.338        0.441
+Ob         1967-1977               11        0.117        0.342        0.444
+Ob         post-1978               47        0.131        0.353        0.403
+Ob         ArcticGRO era           23        0.135        0.358        0.393
+Mackenzie  1967-1977                5        0.124        0.340        0.402
+Mackenzie  post-1978               46        0.140        0.344        0.386
+Mackenzie  ArcticGRO era           22        0.144        0.345        0.377
+Kolyma     post-1978               37        0.037        0.429        0.462
+Kolyma     ArcticGRO era           20        0.042        0.421        0.454
+
+Yenisey winter frac shift pre-1967 → post-1978: 8.4% → 15.2%  (Δ = +6.8 pp)
+Lena    winter frac shift pre-1967 → post-1978: 4.3% → 6.2%  (Δ = +1.9 pp)
+Regulation-driven excess shift (Yenisey − Lena): +4.9 pp
+CRIT A  Yenisey winter-Q shift ≥ 5 pp AND > Lena + 3 pp: PASS
+
+================================================================================
+TEST 2 — NUTRIENT FLUX SEASONAL SHIFT  (ArcticGRO 2003-present)
+================================================================================
+
+Seasonal flux fractions (2003-present, mean conc × seasonal total Q):
+season             winter  spring  summer   fall
+parameter river                                 
+DOC       Lena      0.049   0.528   0.343  0.080
+          Yenisey   0.083   0.588   0.231  0.098
+NH4       Lena      0.085   0.477   0.305  0.133
+          Yenisey   0.192   0.404   0.264  0.140
+NO3       Lena      0.187   0.538   0.158  0.118
+          Yenisey   0.393   0.473   0.028  0.106
+SiO2      Lena      0.089   0.356   0.415  0.141
+          Yenisey   0.189   0.411   0.256  0.144
+TDN       Lena      0.071   0.519   0.321  0.090
+          Yenisey   0.173   0.517   0.201  0.109
+
+Gate inputs:
+  NO3    Yenisey winter =  39.3%   Lena winter =  18.7%   (Δ = +20.6 pp)
+  NH4    Yenisey winter =  19.2%   Lena winter =   8.5%   (Δ = +10.7 pp)
+  TDN    Yenisey winter =  17.3%   Lena winter =   7.1%   (Δ = +10.2 pp)
+  SiO2   Yenisey winter =  18.9%   Lena winter =   8.9%   (Δ = +10.0 pp)
+  DOC    Yenisey winter =   8.3%   Lena winter =   4.9%   (Δ =  +3.4 pp)
+
+CRIT B  Yenisey winter ≥ 15% for ≥3 params: NO3, NH4, TDN, SiO2  → PASS
+CRIT C  Lena winter ≤ 10% for ≥3 params:    NH4, TDN, SiO2, DOC  → PASS
+
+================================================================================
+FINAL DECISION GATE
+================================================================================
+  CRIT A (water-flow shift): PASS
+  CRIT B (Yenisey winter nutrient flux): PASS
+  CRIT C (Lena control at natural seasonality): PASS
+  TOTAL: 3/3
+  VERDICT: STRONG GO — commit 8-10 weeks on Paper 3 v2 claim (a).
