@@ -1,0 +1,17 @@
+==============================================================================
+PAPER 3 -- STEP 6: SILICA DELIVERY vs DIATOM BLOOM WINDOW
+Decoupling metric -- fraction of annual SiO2 delivered pre-bloom
+==============================================================================
+
+river      shelf               status         DJFM  pre-May  pre-break
+------------------------------------------------------------------------------
+Kolyma     East Siberian Sea   control        5.8%     6.8%      37.8%
+Lena       Laptev Sea          control        9.9%    11.3%      31.3%
+Yukon      Bering/Chukchi      control       13.7%    15.9%      35.6%
+Mackenzie  Beaufort Sea        regulated     15.8%    19.4%      46.9%
+Ob         Kara Sea            regulated     25.8%    31.4%      54.5%
+Yenisey    Kara Sea            regulated     19.6%    23.9%      57.0%
+
+  regulated mean pre-May delivery : 24.9%
+  control   mean pre-May delivery : 11.3%
+  decoupling gap (regulated - control): +13.6 pp
