@@ -1,0 +1,82 @@
+==============================================================================
+PAPER 3 — WEEK 1 MULTI-RIVER SEASONAL NUTRIENT PANEL
+ArcticGRO 2003-present | winter = Dec-Mar | mean conc x seasonal Q
+==============================================================================
+
+Rivers with both water-quality and discharge data: Kolyma, Lena, Mackenzie, Ob, Yenisey, Yukon
+
+season               winter  spring  summer   fall
+parameter river                                   
+DOC       Kolyma      0.024   0.540   0.365  0.071
+          Lena        0.049   0.528   0.343  0.080
+          Mackenzie   0.128   0.365   0.377  0.129
+          Ob          0.103   0.328   0.461  0.108
+          Yenisey     0.083   0.588   0.231  0.098
+          Yukon       0.047   0.438   0.356  0.159
+NH4       Kolyma      0.134   0.525   0.270  0.071
+          Lena        0.085   0.477   0.305  0.133
+          Mackenzie   0.223   0.225   0.375  0.176
+          Ob          0.417   0.422   0.055  0.106
+          Yenisey     0.192   0.404   0.264  0.140
+          Yukon       0.265   0.451   0.103  0.181
+NO3       Kolyma      0.101   0.477   0.331  0.091
+          Lena        0.187   0.538   0.158  0.118
+          Mackenzie   0.256   0.357   0.262  0.126
+          Ob          0.279   0.498   0.098  0.125
+          Yenisey     0.393   0.473   0.028  0.106
+          Yukon       0.172   0.294   0.358  0.176
+SiO2      Kolyma      0.058   0.351   0.480  0.111
+          Lena        0.089   0.356   0.415  0.141
+          Mackenzie   0.161   0.335   0.372  0.131
+          Ob          0.239   0.331   0.286  0.144
+          Yenisey     0.189   0.411   0.256  0.144
+          Yukon       0.142   0.288   0.405  0.165
+TDN       Kolyma      0.066   0.524   0.327  0.082
+          Lena        0.071   0.519   0.321  0.090
+          Mackenzie   0.170   0.361   0.337  0.131
+          Ob          0.200   0.374   0.317  0.109
+          Yenisey     0.173   0.517   0.201  0.109
+          Yukon       0.108   0.369   0.360  0.164
+
+------------------------------------------------------------------------------
+Winter nutrient-flux fraction by river (ranked high to low):
+
+  NO3:
+    Yenisey       39.3%
+    Ob            27.9%
+    Mackenzie     25.6%
+    Lena          18.7%
+    Yukon         17.2%
+    Kolyma        10.1%
+
+  NH4:
+    Ob            41.7%
+    Yukon         26.5%
+    Mackenzie     22.3%
+    Yenisey       19.2%
+    Kolyma        13.4%
+    Lena           8.5%
+
+  TDN:
+    Ob            20.0%
+    Yenisey       17.3%
+    Mackenzie     17.0%
+    Yukon         10.8%
+    Lena           7.1%
+    Kolyma         6.6%
+
+  SiO2:
+    Ob            23.9%
+    Yenisey       18.9%
+    Mackenzie     16.1%
+    Yukon         14.2%
+    Lena           8.9%
+    Kolyma         5.8%
+
+  DOC:
+    Mackenzie     12.8%
+    Ob            10.3%
+    Yenisey        8.3%
+    Lena           4.9%
+    Yukon          4.7%
+    Kolyma         2.4%
