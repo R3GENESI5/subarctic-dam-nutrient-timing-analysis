@@ -1,8 +1,10 @@
 # subarctic-dam-nutrient-timing
 
-Analysis pipeline for *Shahid (2026), "Hydroelectric Regulation Reduces Silica–Diatom Bloom Synchrony Across Twenty Subarctic River–Shelf Systems"* (EarthArXiv DOI to be added on release; preprint PDF in `submission/`).
+Analysis pipeline reproducing the numerical results and figures of *Shahid (2026), "Hydroelectric Regulation Reduces Silica–Diatom Bloom Synchrony Across Twenty Subarctic River–Shelf Systems"* (EarthArXiv DOI: pending; Zenodo DOI for this repository: pending).
 
-The repository reproduces every numerical result, table, and figure in the paper from two public data sources: the Arctic Great Rivers Observatory (ArcticGRO) and the Global Aggregation of Stream Silica (GlASS, Jankowski et al. 2025). A clone plus `pip install numpy pandas matplotlib scipy` and 17 + 3 script invocations rebuilds the analysis end-to-end; one `pandoc` invocation rebuilds the PDF and DOCX.
+The repository reproduces every numerical result, table, and figure cited in the paper from two public data sources: the Arctic Great Rivers Observatory (ArcticGRO) and the Global Aggregation of Stream Silica (GlASS; Lehner et al. 2024 / Jankowski et al. 2025). A clone plus `pip install numpy pandas matplotlib scipy` and the script invocations listed below rebuilds the analysis end-to-end. **The manuscript prose lives separately on EarthArXiv; this repository contains only code, data, and figures.**
+
+The visible commit history retains the full iteration sequence — audit cycles, statistical corrections (z-approximation → Student-t for n=6), the expert-review hardening, the GlASS expansion from n=6 to n=20, and the Global Dam Watch DOR refinement — as a transparent record of how the analysis evolved. Commits that touched only the manuscript text were removed during the public-release filtering.
 
 **Twenty-river panel** spans Arctic Ocean drainage (6 rivers, ArcticGRO) and Bothnian Bay / Bothnian Sea / Gulf of Finland drainage (14 rivers, GlASS), with basin-cumulative Degree of Regulation ranging 0 to 0.63. The expanded panel resolves the leverage and small-sample concerns of an earlier six-river-only version of the analysis (preserved in the repo as steps 1–17).
 
