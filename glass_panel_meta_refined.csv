@@ -1,0 +1,21 @@
+river,network,shelf,status_apriori,n_dsi,n_winter_dsi,n_daily_Q,mean_annual_Q_km3,dsi_year_min,dsi_year_max,Q_year_min,Q_year_max,storage_km3,dor,bloom_start,bloom_end,n_dams_gdw,storage_km3_gdw,dor_gdw,dor_final,dor_source,status_final
+Yenisey,GRO,Kara,regulated,148,22,7148,600.33,2003,2021,2002,2022,391.7,0.629,175,230,7,460.6,0.767,0.767,GDW v1.0 basin-cumulative,regulated
+Lulealven,Swedish Goverment,Bothnian Bay,regulated,152,51,4788,17.14,2010,2023,2010,2023,9.5,0.554,110,180,10,7.188,0.419,0.419,GDW v1.0 basin-cumulative,regulated
+Skellefte alv Kvistforsen,Swedish Goverment,Bothnian Bay,regulated,151,51,4788,5.42,2010,2023,2010,2023,2.5,0.461,110,180,4,2.153,0.397,0.397,GDW v1.0 basin-cumulative,regulated
+Indalsalven Bergeforsen,Swedish Goverment,Bothnian Sea,regulated,156,52,4788,14.04,2010,2023,2010,2023,6.0,0.427,100,170,3,2.155,0.153,0.153,GDW v1.0 basin-cumulative,regulated
+Oulujoki 13000,Finnish Environmental Institute,Bothnian Bay,regulated,306,94,16504,8.72,2000,2022,2000,2022,3.5,0.401,110,180,1,2.343,0.269,0.269,GDW v1.0 basin-cumulative,regulated
+Ljusnan Ljusne Strommar,Swedish Goverment,Bothnian Sea,regulated,155,52,4788,7.5,2010,2023,2010,2023,3.0,0.4,100,170,2,0.737,0.098,0.098,GDW v1.0 basin-cumulative,control
+Kymij Huruksela 033 5600,Finnish Environmental Institute,Gulf of Finland,regulated,493,156,16506,9.3,2000,2022,2000,2022,3.5,0.376,95,160,0,0.0,0.0,0.376,literature first-pass (GDW absent),regulated
+Angermanalven Solleftea,Swedish Goverment,Bothnian Sea,regulated,157,53,4788,16.14,2010,2023,2010,2023,5.5,0.341,100,170,6,3.429,0.212,0.212,GDW v1.0 basin-cumulative,regulated
+Dalalven Alvkarleby,Swedish Goverment,Bothnian Sea,regulated,232,76,4788,11.3,2010,2023,2010,2023,3.5,0.31,100,170,0,0.0,0.0,0.31,literature first-pass (GDW absent),regulated
+Ume alv Stornorrfors,Swedish Goverment,Bothnian Sea,regulated,154,53,4788,14.1,2010,2023,2010,2023,4.0,0.284,100,170,0,0.0,0.0,0.284,literature first-pass (GDW absent),regulated
+Mackenzie,GRO,Beaufort,regulated,161,23,7115,302.74,2003,2021,2002,2021,74.0,0.256,170,230,4,75.201,0.248,0.248,GDW v1.0 basin-cumulative,regulated
+KEMIJOKI ISOHAARA 14000,Finnish Environmental Institute,Bothnian Bay,regulated,331,60,16504,18.44,2000,2022,2000,2022,3.6,0.195,110,180,9,4.353,0.236,0.236,GDW v1.0 basin-cumulative,regulated
+Iijoki Raasakan voimal,Finnish Environmental Institute,Bothnian Bay,regulated,338,67,16504,5.8,2000,2022,2000,2022,1.0,0.172,110,180,0,0.0,0.0,0.172,literature first-pass (GDW absent),regulated
+Ob,GRO,Kara,regulated,151,22,7167,419.97,2003,2021,2002,2022,58.8,0.145,175,230,5,62.089,0.148,0.148,GDW v1.0 basin-cumulative,regulated
+Kolyma,GRO,East Siberian,control,104,17,7070,106.13,2003,2021,2002,2022,15.1,0.142,185,240,2,6.86,0.065,0.065,GDW v1.0 basin-cumulative,control
+Pite alv Bolebyn,Swedish Goverment,Bothnian Bay,control,154,50,4788,5.56,2010,2023,2010,2023,0.5,0.09,110,180,0,0.0,0.0,0.09,literature first-pass (GDW absent),control
+Lena,GRO,Laptev,control,151,19,7138,589.34,2003,2021,2002,2022,35.9,0.066,165,225,1,35.9,0.061,0.061,GDW v1.0 basin-cumulative,control
+Yukon,GRO,Bering,control,130,19,7134,216.13,2003,2021,2002,2021,0.5,0.002,130,200,0,0.0,0.0,0.002,literature first-pass (GDW absent),control
+Kalixalven,Swedish Goverment,Bothnian Bay,control,156,53,4788,10.45,2010,2023,2010,2023,0.0,0.0,110,180,0,0.0,0.0,0.0,literature first-pass (GDW absent),control
+TORNIONJ KUKKOLA 14310,Finnish Environmental Institute,Bothnian Bay,control,339,60,16506,14.34,2000,2022,2000,2022,0.0,0.0,110,180,0,0.0,0.0,0.0,literature first-pass (GDW absent),control

@@ -1,0 +1,55 @@
+================================================================================
+STEP 19-REFINED: DOR DOSE-RESPONSE WITH GDW-CANONICAL DOR
+================================================================================
+
+A priori classification (14 reg, 6 ctl):
+  regulated mean in-bloom : 24.82%
+  control   mean in-bloom : 35.80%
+  synchrony gap           : -10.97 pp
+
+Refined classification (13 reg, 7 ctl) using DOR threshold 0.10 on GDW-canonical:
+  regulated mean in-bloom : 24.68%
+  control   mean in-bloom : 34.49%
+  synchrony gap           : -9.80 pp
+
+--- DOR dose-response with GDW-refined DOR ---
+  n = 20
+  OLS slope     : -0.269 per unit DOR  (SE 0.062)
+  R^2           : 0.513
+  t             : -4.35    df = 18
+  p (Student-t, 2-sided): 0.00038
+  Spearman rho  : -0.769
+
+  For reference (first-pass DOR result):
+    slope -0.284, R^2 0.586, p 0.00008, rho -0.800
+
+--- LOO-CV with refined DOR ---
+dropped                          slope     R^2         p      rho
+----------------------------------------------------------------------
+Yenisey                         -0.340   0.480   0.00101   -0.731
+Lulealven                       -0.276   0.512   0.00058   -0.768
+Skellefte alv Kvistforsen       -0.274   0.511   0.00058   -0.768
+Indalsalven Bergeforsen         -0.272   0.523   0.00047   -0.789
+Oulujoki 13000                  -0.262   0.540   0.00034   -0.770
+Ljusnan Ljusne Strommar         -0.278   0.537   0.00036   -0.780
+Kymij Huruksela 033 5600        -0.261   0.493   0.00081   -0.770
+Angermanalven Solleftea         -0.269   0.517   0.00052   -0.771
+Dalalven Alvkarleby             -0.260   0.513   0.00056   -0.756
+Ume alv Stornorrfors            -0.271   0.520   0.00050   -0.789
+Mackenzie                       -0.270   0.516   0.00053   -0.773
+KEMIJOKI ISOHAARA 14000         -0.270   0.527   0.00043   -0.785
+Iijoki Raasakan voimal          -0.266   0.514   0.00056   -0.798
+Ob                              -0.280   0.599   0.00010   -0.838
+Kolyma                          -0.269   0.505   0.00065   -0.761
+Pite alv Bolebyn                -0.256   0.506   0.00063   -0.749
+Lena                            -0.269   0.503   0.00067   -0.750
+Yukon                           -0.275   0.507   0.00062   -0.750
+Kalixalven                      -0.235   0.483   0.00096   -0.732
+TORNIONJ KUKKOLA 14310          -0.253   0.474   0.00111   -0.732
+
+  slope range: [-0.340, -0.235]
+  R^2 range  : [0.474, 0.599]
+  rho range  : [-0.838, -0.731]
+  slope negative in 20/20 fits
+  p < 0.001 in 18/20 fits
+  p < 0.01  in 20/20 fits

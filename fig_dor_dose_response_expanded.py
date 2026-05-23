@@ -21,6 +21,10 @@ OUT = ROOT / "fig_dor_dose_response_expanded.png"
 
 def main():
     s = pd.read_csv(ROOT / "step18_synchrony_expanded.csv")
+    # Merge in GDW-refined DOR (canonical where available, literature fallback)
+    refined = pd.read_csv(ROOT / "glass_panel_meta_refined.csv")
+    s = s.merge(refined[["river", "dor_final", "dor_source"]], on="river")
+    s = s.drop(columns=["dor"]).rename(columns={"dor_final": "dor"})
     s = s.sort_values("dor").reset_index(drop=True)
 
     # OLS + 95% CI band

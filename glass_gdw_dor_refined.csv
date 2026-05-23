@@ -1,0 +1,21 @@
+river,n_dams_gdw,storage_km3_gdw,mean_annual_Q_km3,dor_gdw,dor_first_pass,dor_diff,top_reservoirs
+Yenisey,7,460.6,600.33,0.767,0.629,0.138,Bratskoye(169000 on Angara); Krasnoyarskoye(73300 on Yenisei); Ust-Ilimskoye(59300 on Angara); noname(58200 on Angara); Baikal(46000 on Angara)
+Lulealven,10,7.188,17.14,0.419,0.554,-0.135,Akkajaure(5900 on Lulealven); Stora Lulevatten(610 on Lulealven); Parkijaure(460 on Lilla Lulealven); noname(68 on Lilla Lulealven); noname(54 on Lulealven)
+Skellefte alv Kvistforsen,4,2.153,5.42,0.397,0.461,-0.064,noname(778 on Skelleftealven); noname(740 on Skelleftealven); noname(605 on Skelleftealven); Bastuselet(30 on Skelleftealven)
+Oulujoki 13000,1,2.343,8.72,0.269,0.401,-0.132,Oulujarvi(2343 on Oulujoki)
+Mackenzie,4,75.201,302.74,0.248,0.256,-0.008,Williston(74300 on Peace); noname(500 on Peace); noname(216 on Peace); noname(185 on Athabasca)
+KEMIJOKI ISOHAARA 14000,9,4.353,18.44,0.236,0.195,0.041,Lokan Terkojarvi(1460 on Luiro); Porttipahta(1353 on Kitinen); Kemijarvi(1100 on Kemijoki); noname(115 on Kemijoki); noname(100 on Kemijoki)
+Angermanalven Solleftea,6,3.429,16.14,0.212,0.341,-0.129,noname(1815 on Angermanalven); noname(500 on Faxalven); Kvarnbergsvattnet(500 on Angerman); noname(414 on Angermanalven); Jormvattnet(100 on Angerman)
+Indalsalven Bergeforsen,3,2.155,14.04,0.153,0.427,-0.274,Torrojen(1200 on Indalsalven); Storsjon(505 on Indalsalven); Kallsjon(450 on Indalsalven)
+Ob,5,62.089,419.97,0.148,0.145,0.003,Lake Zaysan(49800 on Irtysh); Novosibirskoye(8800 on Ob); noname(2390 on Irtysh); noname(817 on Tobol); Hinge(282 on Irtysh)
+Ljusnan Ljusne Strommar,2,0.737,7.5,0.098,0.4,-0.302,noname(500 on Ljusnan); noname(237 on Ljusnan)
+Kolyma,2,6.86,106.13,0.065,0.142,-0.077,noname(5400 on Kolyma); noname(1460 on Kolyma)
+Lena,1,35.9,589.34,0.061,0.066,-0.005,Vilyuyskoye(35900 on Vilyui)
+Dalalven Alvkarleby,0,0.0,11.3,0.0,0.31,-0.31,
+Ume alv Stornorrfors,0,0.0,14.1,0.0,0.284,-0.284,
+Kymij Huruksela 033 5600,0,0.0,9.3,0.0,0.376,-0.376,
+Iijoki Raasakan voimal,0,0.0,5.8,0.0,0.172,-0.172,
+Pite alv Bolebyn,0,0.0,5.56,0.0,0.09,-0.09,
+Yukon,0,0.0,216.13,0.0,0.002,-0.002,
+Kalixalven,0,0.0,10.45,0.0,0.0,0.0,
+TORNIONJ KUKKOLA 14310,0,0.0,14.34,0.0,0.0,0.0,
