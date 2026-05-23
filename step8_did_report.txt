@@ -30,6 +30,25 @@ Bootstrap: 5000 iterations, 95% CI, 1-sided p (H1: DiD > 0)
   95% CI: [+4.21, +5.72] pp
   one-sided p (DiD <= 0): 0.0000
 
+==============================================================================
+BOOTSTRAP BLOCK-LENGTH SENSITIVITY (per audit point)
+==============================================================================
+
+river          lag-1 ac   n_obs
+--------------------------------------------------
+Yenisey          +0.834      74
+Lena             +0.572      87
+Ob               +0.367      88
+Mackenzie        -0.192      51
+Kolyma           +0.545      37
+Yukon            +0.447      45
+
+5-year block-bootstrap sensitivity check on the DiD CIs:
+pair                         CI width (1yr blk)    CI width (5yr blk)   ratio
+------------------------------------------------------------------------------
+Ob vs Lena                               1.86 pp                2.19 pp    1.18
+Yenisey vs Lena                          1.58 pp                2.10 pp    1.33
+
 --- Mackenzie descriptive (Bennett 1968; record starts 1972) ---
   Mackenzie post-dam DJFM frac (1972-): 13.86%  (n=51)
   Yukon  same period   DJFM frac      : 9.10%  (n=44)

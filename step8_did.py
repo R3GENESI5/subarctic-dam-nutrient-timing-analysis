@@ -65,23 +65,45 @@ def winter_fraction_by_wy(qr):
     return out["frac"]
 
 
-def block_means(series, n_iter):
-    """Bootstrap mean of a series by resampling its index with replacement."""
+def block_means(series, n_iter, block_len=1):
+    """Bootstrap mean of a series. If block_len > 1, sample contiguous
+    blocks of that length (with wrap-around) to preserve autocorrelation."""
     arr = series.values
     n = len(arr)
-    idx = RNG.integers(0, n, size=(n_iter, n))
-    return arr[idx].mean(axis=1)
+    if block_len <= 1:
+        idx = RNG.integers(0, n, size=(n_iter, n))
+        return arr[idx].mean(axis=1)
+    # moving-block bootstrap: pick n/block_len starting indices, take
+    # contiguous blocks of block_len (wrap with modulo)
+    n_blocks = max(1, n // block_len)
+    starts = RNG.integers(0, n, size=(n_iter, n_blocks))
+    offsets = np.arange(block_len)
+    idx = (starts[:, :, None] + offsets[None, None, :]) % n  # iter x blocks x len
+    samples = arr[idx]  # iter x blocks x len
+    return samples.reshape(n_iter, -1).mean(axis=1)
 
 
-def did_with_ci(reg_pre, reg_post, ctl_pre, ctl_post, n_iter=N_BOOT):
-    boot_reg = block_means(reg_post, n_iter) - block_means(reg_pre, n_iter)
-    boot_ctl = block_means(ctl_post, n_iter) - block_means(ctl_pre, n_iter)
+def did_with_ci(reg_pre, reg_post, ctl_pre, ctl_post,
+                n_iter=N_BOOT, block_len=1):
+    boot_reg = (block_means(reg_post, n_iter, block_len)
+                - block_means(reg_pre, n_iter, block_len))
+    boot_ctl = (block_means(ctl_post, n_iter, block_len)
+                - block_means(ctl_pre, n_iter, block_len))
     boot_did = boot_reg - boot_ctl
     point = ((reg_post.mean() - reg_pre.mean())
              - (ctl_post.mean() - ctl_pre.mean()))
     lo, hi = np.percentile(boot_did, [2.5, 97.5])
     p_one_sided = (boot_did <= 0).mean()  # H1: DiD > 0
     return point, lo, hi, p_one_sided
+
+
+def lag1_autocorr(series):
+    """Lag-1 autocorrelation of a 1D series."""
+    x = series.values
+    if len(x) < 3:
+        return np.nan
+    x0, x1 = x[:-1], x[1:]
+    return np.corrcoef(x0, x1)[0, 1]
 
 
 def main():
@@ -133,6 +155,41 @@ def main():
                          ci_hi_pp=hi * 100, p_one_sided=p,
                          n_reg_pre=len(reg_pre), n_reg_post=len(reg_post),
                          n_ctl_pre=len(ctl_pre), n_ctl_post=len(ctl_post)))
+
+    # --- Block-length sensitivity check and lag-1 autocorrelation report ---
+    # Addresses the bootstrap-block-length question: if winter Q fraction has
+    # low autocorrelation across water years, single-year blocks give an
+    # honest CI; if autocorrelation is high, 5-year blocks should give a
+    # wider CI.
+    w("\n" + "=" * 78)
+    w("BOOTSTRAP BLOCK-LENGTH SENSITIVITY (per audit point)")
+    w("=" * 78)
+    w(f"\n{'river':<12}{'lag-1 ac':>11}{'n_obs':>8}")
+    w("-" * 50)
+    for r in ["Yenisey", "Lena", "Ob", "Mackenzie", "Kolyma", "Yukon"]:
+        s = by_river_frac.get(r)
+        if s is None or len(s) < 3:
+            continue
+        ac = lag1_autocorr(s)
+        w(f"{r:<12}{ac:>+11.3f}{len(s):>8d}")
+
+    w("\n5-year block-bootstrap sensitivity check on the DiD CIs:")
+    w(f"{'pair':<25}{'CI width (1yr blk)':>22}{'CI width (5yr blk)':>22}{'ratio':>8}")
+    w("-" * 78)
+    for reg, ctl, year, label in PAIRS:
+        rf, cf = by_river_frac[reg], by_river_frac[ctl]
+        reg_pre = rf[rf.index < year]
+        reg_post = rf[rf.index >= year]
+        ctl_pre = cf[cf.index < year]
+        ctl_post = cf[cf.index >= year]
+        _, lo1, hi1, _ = did_with_ci(reg_pre, reg_post, ctl_pre, ctl_post,
+                                     block_len=1)
+        _, lo5, hi5, _ = did_with_ci(reg_pre, reg_post, ctl_pre, ctl_post,
+                                     block_len=5)
+        w1 = (hi1 - lo1) * 100
+        w5 = (hi5 - lo5) * 100
+        w(f"{reg+' vs '+ctl:<25}{w1:>20.2f} pp{w5:>20.2f} pp"
+          f"{w5/w1:>8.2f}")
 
     # Descriptive Mackenzie context (no DiD)
     w("\n--- Mackenzie descriptive (Bennett 1968; record starts 1972) ---")
