@@ -1,0 +1,88 @@
+====================================================================================
+PAPER 3 -- STEP 15: TIME-RESOLVED RESERVOIR-FILLING vs WINTER Q
+Does differential winter-Q fraction (regulated - control) track
+cumulative basin-storage curve year by year?
+====================================================================================
+
+--- Yenisey (regulated)  vs  Lena (control) ---
+  note: Vilyuy on Lena adds 36 km^3, much smaller
+  years compared: 1937 - 2024  (n=73)
+
+  Pearson r:
+    Yenisey winter-Q frac     ~ Yenisey cumulative storage  : r = +0.897  (n=73)
+    (Yenisey - Lena) winter-Q ~ (Yenisey - Lena) storage  : r = +0.823  (n=73)  <-- climate-corrected
+
+  Decadal means (climate-corrected):
+    decade    storage diff (km3)    winter Q diff (pp)
+   1930s                    0.0                  4.44
+   1940s                    0.0                  4.24
+   1950s                    0.2                  4.03
+   1960s                   84.3                  4.57
+   1970s                  207.7                  5.35
+   1980s                  283.8                  7.95
+   1990s                  297.6                  9.10
+   2000s                  297.6                  9.52
+   2010s                  332.5                  8.32
+   2020s                  355.8                  9.96
+
+--- Ob (regulated)  vs  Lena (control) ---
+  note: same Lena placebo; Vilyuy effect noted
+  years compared: 1937 - 2024  (n=86)
+
+  Pearson r:
+    Ob winter-Q frac     ~ Ob cumulative storage  : r = +0.491  (n=86)
+    (Ob - Lena) winter-Q ~ (Ob - Lena) storage  : r = +0.149  (n=86)  <-- climate-corrected
+
+  Decadal means (climate-corrected):
+    decade    storage diff (km3)    winter Q diff (pp)
+   1930s                    0.0                  6.08
+   1940s                    0.0                  5.78
+   1950s                    2.6                  6.92
+   1960s                   46.8                  7.24
+   1970s                   22.9                  7.66
+   1980s                   22.9                  7.28
+   1990s                   22.9                  6.60
+   2000s                   22.9                  5.98
+   2010s                   22.9                  7.62
+   2020s                   22.9                  6.91
+
+--- Mackenzie (regulated)  vs  Yukon (control) ---
+  note: geographic match; weak DOR contrast
+  years compared: 1976 - 2024  (n=44)
+
+  Pearson r:
+    Mackenzie winter-Q frac     ~ Mackenzie cumulative storage  : r = +nan  (n=44)
+    (Mackenzie - Yukon) winter-Q ~ (Mackenzie - Yukon) storage  : r = +nan  (n=44)  <-- climate-corrected
+
+  Decadal means (climate-corrected):
+    decade    storage diff (km3)    winter Q diff (pp)
+   1970s                   73.5                  2.72
+   1980s                   73.5                  4.12
+   1990s                   73.5                  6.00
+   2000s                   73.5                  5.94
+   2010s                   73.5                  5.24
+   2020s                   73.5                  3.42
+
+--- Kolyma (regulated)  vs  Yukon (control) ---
+  note: descriptive only; Kolyma record starts 1978
+  years compared: 1979 - 2025  (n=35)
+
+  Pearson r:
+    Kolyma winter-Q frac     ~ Kolyma cumulative storage  : r = +0.266  (n=35)
+    (Kolyma - Yukon) winter-Q ~ (Kolyma - Yukon) storage  : r = +0.190  (n=35)  <-- climate-corrected
+
+  Decadal means (climate-corrected):
+    decade    storage diff (km3)    winter Q diff (pp)
+   1970s                   -0.5                 -7.47
+   1980s                   14.6                 -6.14
+   1990s                   14.6                 -3.79
+   2000s                   14.6                 -4.01
+   2010s                   14.6                 -6.59
+   2020s                   14.6                 -5.55
+
+====================================================================================
+  Pearson r interpretation:
+    r > 0.5  : differential winter Q fraction tracks the storage curve
+               -- continuous-dose-response causal evidence within-river.
+    r ~ 0    : winter Q changes are independent of reservoir filling
+               -- DiD signal at the breakpoint not sustained over time.

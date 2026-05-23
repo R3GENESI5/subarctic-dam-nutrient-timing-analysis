@@ -1,0 +1,22 @@
+================================================================================
+PAPER 3 -- STEP 7: SHELF-SPECIFIC SiO2-BLOOM SYNCHRONY INDEX
+SYNC = fraction of annual SiO2 delivered during shelf open-water
+       diatom bloom window (start_doy .. end_doy)
+================================================================================
+
+river      shelf               window        status          pre    SYNC    post
+--------------------------------------------------------------------------------
+Kolyma     East Siberian Sea   185-240       control       37.6%   29.8%   32.6%
+Lena       Laptev Sea          165-225       control       27.5%   33.3%   39.2%
+Yukon      Bering/Chukchi      130-200       control       12.4%   32.5%   55.1%
+Mackenzie  Beaufort Sea        170-230       regulated     39.8%   28.7%   31.5%
+Ob         Kara Sea            175-230       regulated     46.9%   21.7%   31.3%
+Yenisey    Kara Sea            175-230       regulated     50.7%   17.7%   31.6%
+
+  regulated mean in-bloom SYNC : 22.7%
+  control   mean in-bloom SYNC : 31.9%
+  synchrony gap (regulated - control): -9.2 pp
+
+  Interpretation: a negative gap means regulated rivers deliver a
+  SMALLER share of annual silica during the bloom-accessible window
+  -- a measurable supply-demand timing mismatch.

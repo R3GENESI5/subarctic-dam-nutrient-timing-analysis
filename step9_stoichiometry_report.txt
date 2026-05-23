@@ -1,0 +1,26 @@
+================================================================================
+PAPER 3 -- STEP 9: BLOOM-WINDOW STOICHIOMETRY (Si:DIN)
+Diatom requirement Si:DIN ~ 1 (Brzezinski 1985).
+Below 1 -> silica-limiting -> community shifts to flagellates.
+================================================================================
+
+river      shelf               status       Si:DIN ann  Si:DIN bloom    delta
+--------------------------------------------------------------------------------
+Kolyma     East Siberian Sea   control           19.50         33.10   +13.59
+Lena       Laptev Sea          control           22.06         43.96   +21.90
+Yukon      Bering/Chukchi      control           11.71         12.90    +1.20
+Mackenzie  Beaufort Sea        regulated         11.12         14.33    +3.22
+Ob         Kara Sea            regulated          6.61         15.39    +8.78
+Yenisey    Kara Sea            regulated         11.92         49.52   +37.60
+
+  regulated mean Si:DIN_bloom : 26.42
+  control   mean Si:DIN_bloom : 29.98
+  stoichiometric gap (regulated - control): -3.57
+
+  regulated mean Si:DIN_annual: 9.88
+  control   mean Si:DIN_annual: 17.76
+  annual gap (regulated - control): -7.87
+
+  Reading: if Si:DIN_bloom < Si:DIN_annual in regulated rivers more
+  than in controls, regulation DIFFERENTIALLY depletes silica in the
+  bloom-accessible window -- the ratio mismatch, not just timing.

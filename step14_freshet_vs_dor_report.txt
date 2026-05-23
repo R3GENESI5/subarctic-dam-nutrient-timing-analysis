@@ -1,0 +1,30 @@
+========================================================================================
+PAPER 3 -- STEP 14: FRESHET COMPRESSION METRICS vs DOR (post-1980)
+Hydrograph signature of regulation -- the SUMMER mirror of step 8.
+========================================================================================
+
+river          DOR  peak DOY   peakedness   JJAS frac  dur>2x (d)      CV  n_yr
+----------------------------------------------------------------------------------------
+Yukon        0.002     160.2         2.92       62.7%        47.0    0.82    40
+Lena         0.066     155.9         6.31       76.8%        59.2    1.30    44
+Kolyma       0.142     157.0         6.33       80.7%        65.5    1.44    36
+Ob           0.145     153.9         2.75       60.7%        71.3    0.80    44
+Mackenzie    0.256     152.3         2.85       56.4%        39.9    0.70    43
+Yenisey      0.629     154.2         5.80       55.4%        35.4    1.10    45
+
+--- OLS regressions vs DOR (n=6, descriptive) ---
+
+  peakedness   ~ DOR   (expect NEGATIVE (regulation flattens peak))
+    slope +2.106 (SE 3.932)  R^2 0.067  t +0.54  p 0.592  rho -0.257
+
+  jjas_frac    ~ DOR   (expect NEGATIVE (water moved out of summer))
+    slope -0.256 (SE 0.202)  R^2 0.286  t -1.27  p 0.205  rho -0.771
+
+  duration_2x  ~ DOR   (expect NEGATIVE (peakedness reduced))
+    slope -38.689 (SE 25.950)  R^2 0.357  t -1.49  p 0.136  rho -0.429
+
+  cv           ~ DOR   (expect NEGATIVE (smoother hydrograph))
+    slope +0.027 (SE 0.672)  R^2 0.000  t +0.04  p 0.968  rho -0.314
+
+  peak_doy     ~ DOR   (no a priori sign (timing may shift))
+    slope -6.883 (SE 5.156)  R^2 0.308  t -1.33  p 0.182  rho -0.771

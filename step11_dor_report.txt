@@ -1,0 +1,36 @@
+==============================================================================
+PAPER 3 -- STEP 11: DEGREE OF REGULATION (DOR) DOSE-RESPONSE
+DOR = reservoir storage / mean annual Q (Nilsson 2005, Grill 2019)
+==============================================================================
+
+river           DOR   in-bloom   pre-May    DJFM Q
+------------------------------------------------------------------------------
+Yukon         0.002      32.5%     15.9%      9.0%
+Lena          0.066      33.3%     11.3%      5.3%
+Kolyma        0.142      29.8%      6.8%      3.6%
+Ob            0.145      21.7%     31.4%     12.1%
+Mackenzie     0.256      28.7%     19.4%     13.6%
+Yenisey       0.629      17.7%     23.9%     11.4%
+
+--- OLS regressions (n=6, descriptive) ---
+
+  in-bloom SiO2 fraction (step 7)   (expect NEGATIVE slope)
+    slope     : -0.229  per unit DOR  (SE 0.080)
+    intercept : +0.320
+    R^2       : 0.670
+    t         : -2.85    p (z-approx, 2-sided) : 0.004
+    Spearman rho (rank corr) : -0.886   (more honest at n=6)
+
+  pre-May SiO2 fraction (step 6)   (expect POSITIVE slope)
+    slope     : +0.154  per unit DOR  (SE 0.182)
+    intercept : +0.149
+    R^2       : 0.152
+    t         : +0.85    p (z-approx, 2-sided) : 0.398
+    Spearman rho (rank corr) : +0.600   (more honest at n=6)
+
+  DJFM discharge fraction   (expect POSITIVE slope)
+    slope     : +0.076  per unit DOR  (SE 0.080)
+    intercept : +0.076
+    R^2       : 0.185
+    t         : +0.95    p (z-approx, 2-sided) : 0.341
+    Spearman rho (rank corr) : +0.600   (more honest at n=6)

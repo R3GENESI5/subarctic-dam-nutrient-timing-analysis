@@ -1,0 +1,36 @@
+==============================================================================
+PAPER 3 -- STEP 8: PLACEBO DIFFERENCE-IN-DIFFERENCES
+Test: did regulated rivers shift more flow into DJFM than the
+      unregulated control over the same calendar period?
+Metric: winter discharge fraction = DJFM Q / annual Q (water-year)
+Bootstrap: 5000 iterations, 95% CI, 1-sided p (H1: DiD > 0)
+==============================================================================
+
+--- Ob (regulated) vs Lena (control)   break: Novosibirsk 1957 ---
+  Ob         pre  n= 20 (1937-1956)  mean DJFM frac = 10.51%
+  Ob         post n= 68 (1957-2025)  mean DJFM frac = 12.69%
+  Lena       pre  n= 20 (1937-1956)  mean DJFM frac =  4.18%
+  Lena       post n= 67 (1957-2024)  mean DJFM frac =  5.68%
+
+  Delta Ob (post-pre)  : +2.18 pp
+  Delta Lena (post-pre)  : +1.50 pp  (placebo)
+  DiD = (Ob delta) - (Lena delta) : +0.68 pp
+  95% CI: [-0.28, +1.57] pp
+  one-sided p (DiD <= 0): 0.0818
+
+--- Yenisey (regulated) vs Lena (control)   break: Krasnoyarsk 1967 ---
+  Yenisey    pre  n= 26 (1937-1962)  mean DJFM frac =  8.44%
+  Yenisey    post n= 48 (1967-2025)  mean DJFM frac = 14.93%
+  Lena       pre  n= 29 (1937-1966)  mean DJFM frac =  4.32%
+  Lena       post n= 58 (1967-2024)  mean DJFM frac =  5.85%
+
+  Delta Yenisey (post-pre)  : +6.49 pp
+  Delta Lena (post-pre)  : +1.53 pp  (placebo)
+  DiD = (Yenisey delta) - (Lena delta) : +4.96 pp
+  95% CI: [+4.21, +5.72] pp
+  one-sided p (DiD <= 0): 0.0000
+
+--- Mackenzie descriptive (Bennett 1968; record starts 1972) ---
+  Mackenzie post-dam DJFM frac (1972-): 13.86%  (n=51)
+  Yukon  same period   DJFM frac      : 9.10%  (n=44)
+  level gap (Mackenzie - Yukon): +4.76 pp  (descriptive only -- no pre-dam baseline)

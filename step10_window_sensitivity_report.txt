@@ -1,0 +1,25 @@
+================================================================================
+PAPER 3 -- STEP 10: BLOOM-WINDOW SENSITIVITY SWEEP
+Synchrony gap (regulated mean - control mean), in percentage points,
+across +/- 15-day perturbations of shelf bloom start and end DOY.
+Rows: start_doy shift (ds). Cols: end_doy shift (de).
+================================================================================
+
+   ds\de   -15   -10    -5    +0    +5   +10   +15
+--------------------------------------------------------------------------------
+  -15     -7.0  -7.6  -8.4  -9.3 -10.2 -11.2 -12.2
+  -10     -7.0  -7.6  -8.4  -9.2 -10.2 -11.2 -12.2
+   -5     -6.9  -7.5  -8.3  -9.2 -10.1 -11.1 -12.1
+   +0     -6.9  -7.5  -8.3  -9.2 -10.1 -11.1 -12.1  <- literature
+   +5     -6.6  -7.3  -8.1  -8.9  -9.9 -10.9 -11.9
+  +10     -6.2  -6.9  -7.6  -8.5  -9.4 -10.5 -11.4
+  +15     -5.6  -6.3  -7.0  -7.9  -8.8  -9.9 -10.8
+
+  literature (ds=0, de=0) gap : -9.16 pp
+  min  across 49 perturbations : -12.22 pp
+  median                              : -8.92 pp
+  max                                 : -5.61 pp
+  fraction of cells with negative gap : 49/49 = 100.0%
+
+  Verdict: gap remains negative under EVERY +/-15-day perturbation.
+  Step 7's synchrony result is robust to bloom-window choice.
