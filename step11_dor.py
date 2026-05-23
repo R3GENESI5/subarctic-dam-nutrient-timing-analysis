@@ -81,9 +81,9 @@ def ols_with_stats(x, y):
     r2 = 1 - ss_res / syy if syy > 0 else np.nan
     se = np.sqrt(ss_res / (n - 2) / sxx)
     t = slope / se
-    # two-sided p, t-dist with n-2 dof; approximate via normal for simplicity
-    from math import erf, sqrt
-    p = 2 * (1 - 0.5 * (1 + erf(abs(t) / sqrt(2))))  # z-approx; n=6 is small
+    # two-sided p from Student's t with n-2 dof (correct for small samples)
+    from scipy import stats as _stats
+    p = 2 * _stats.t.sf(abs(t), df=n - 2)
     return slope, intercept, r2, se, t, p
 
 
@@ -134,7 +134,7 @@ def main():
         w(f"    slope     : {slope:+.3f}  per unit DOR  (SE {se:.3f})")
         w(f"    intercept : {intercept:+.3f}")
         w(f"    R^2       : {r2:.3f}")
-        w(f"    t         : {t:+.2f}    p (z-approx, 2-sided) : {p:.3f}")
+        w(f"    t         : {t:+.2f}    p (Student-t, df=n-2) : {p:.3f}")
         w(f"    Spearman rho (rank corr) : {rho:+.3f}   (more honest at n=6)")
 
     report = "\n".join(lines)

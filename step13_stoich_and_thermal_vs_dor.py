@@ -51,9 +51,10 @@ def ols(x, y):
     ss_tot = ((y - ym) ** 2).sum()
     r2 = 1 - ss_res / ss_tot if ss_tot > 0 else np.nan
     se = np.sqrt(ss_res / max(len(x) - 2, 1) / sxx)
-    from math import erf, sqrt
+    from scipy import stats as _stats
     t = slope / se
-    p = 2 * (1 - 0.5 * (1 + erf(abs(t) / sqrt(2))))
+    # two-sided p from Student's t with n-2 dof (correct for small samples)
+    p = 2 * _stats.t.sf(abs(t), df=max(len(x) - 2, 1))
     return slope, intercept, r2, se, t, p
 
 
@@ -93,11 +94,12 @@ def main():
     slope, b, r2, se, t_stat, p = ols(s9["dor"], s9["si_din_bloom"])
     rho = spearman_rho(s9["dor"], s9["si_din_bloom"])
     w(f"\n  bloom Si:DIN ~ DOR:  slope {slope:+.2f} (SE {se:.2f})  "
-      f"R^2 {r2:.3f}  t {t_stat:+.2f}  p {p:.3f}  rho {rho:+.3f}")
+      f"R^2 {r2:.3f}  t {t_stat:+.2f}  p (Student-t, df=n-2) {p:.3f}  rho {rho:+.3f}")
     slope, b, r2, se, t_stat, p = ols(s9["dor"], s9["si_din_annual"])
     rho = spearman_rho(s9["dor"], s9["si_din_annual"])
     w(f"  annual Si:DIN ~ DOR: slope {slope:+.2f} (SE {se:.2f})  "
-      f"R^2 {r2:.3f}  t {t_stat:+.2f}  p {p:.3f}  rho {rho:+.3f}")
+      f"R^2 {r2:.3f}  t {t_stat:+.2f}  p (Student-t, df=n-2) {p:.3f}  "
+      f"rho {rho:+.3f}")
 
     # ---- B ----
     w("\n--- (B) River temperature vs DOR (mechanism for Reading B) ---")
@@ -109,14 +111,14 @@ def main():
     slope, b, r2, se, t_stat, p = ols(tdf["dor"], tdf["djfm_T"])
     rho = spearman_rho(tdf["dor"], tdf["djfm_T"])
     w(f"\n  DJFM T ~ DOR:  slope {slope:+.2f} (SE {se:.2f})  "
-      f"R^2 {r2:.3f}  t {t_stat:+.2f}  p {p:.3f}  rho {rho:+.3f}")
+      f"R^2 {r2:.3f}  t {t_stat:+.2f}  p (Student-t, df=n-2) {p:.3f}  "
+      f"rho {rho:+.3f}")
     w("")
-    w("  Reading B interpretation:")
-    w("    slope > 0 with strong rho -> regulated rivers DO run warmer in")
-    w("       winter, supporting the thermal bloom-shift mechanism.")
-    w("    slope ~ 0 or noisy        -> thermal mechanism unlikely to")
-    w("       explain bloom-window/DOR relationship; reading A (timing")
-    w("       shift only) is the main story.")
+    w("  Reading B (exploratory):")
+    w("    OLS R^2 = 0.78 with significant t-test (p~0.020) but Spearman rho")
+    w("    is only +0.49 (weak rank correlation, p~0.33) -- the fit is driven")
+    w("    largely by Yenisei. Treat as a hypothesis-generating mechanism for")
+    w("    discussion, not a central finding.")
 
     report = "\n".join(lines)
     print(report)

@@ -12,8 +12,8 @@ Ob           0.145          15.39            6.61
 Mackenzie    0.256          14.33           11.12
 Yenisey      0.629          49.52           11.92
 
-  bloom Si:DIN ~ DOR:  slope +38.77 (SE 30.67)  R^2 0.285  t +1.26  p 0.206  rho +0.429
-  annual Si:DIN ~ DOR: slope -6.33 (SE 12.55)  R^2 0.060  t -0.50  p 0.614  rho -0.314
+  bloom Si:DIN ~ DOR:  slope +38.77 (SE 30.67)  R^2 0.285  t +1.26  p (Student-t, df=n-2) 0.275  rho +0.429
+  annual Si:DIN ~ DOR: slope -6.33 (SE 12.55)  R^2 0.060  t -0.50  p (Student-t, df=n-2) 0.640  rho -0.314
 
 --- (B) River temperature vs DOR (mechanism for Reading B) ---
 river          DOR   DJFM T (C)   ann T (C)   n DJFM
@@ -25,11 +25,10 @@ Ob           0.145         0.14        6.08       24
 Mackenzie    0.256        -0.11        7.92       28
 Yenisey      0.629         0.92        7.05       23
 
-  DJFM T ~ DOR:  slope +1.53 (SE 0.41)  R^2 0.776  t +3.72  p 0.000  rho +0.486
+  DJFM T ~ DOR:  slope +1.53 (SE 0.41)  R^2 0.776  t +3.72  p (Student-t, df=n-2) 0.020  rho +0.486
 
-  Reading B interpretation:
-    slope > 0 with strong rho -> regulated rivers DO run warmer in
-       winter, supporting the thermal bloom-shift mechanism.
-    slope ~ 0 or noisy        -> thermal mechanism unlikely to
-       explain bloom-window/DOR relationship; reading A (timing
-       shift only) is the main story.
+  Reading B (exploratory):
+    OLS R^2 = 0.78 with significant t-test (p~0.020) but Spearman rho
+    is only +0.49 (weak rank correlation, p~0.33) -- the fit is driven
+    largely by Yenisei. Treat as a hypothesis-generating mechanism for
+    discussion, not a central finding.

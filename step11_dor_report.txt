@@ -18,19 +18,19 @@ Yenisey       0.629      17.7%     23.9%     11.4%
     slope     : -0.229  per unit DOR  (SE 0.080)
     intercept : +0.320
     R^2       : 0.670
-    t         : -2.85    p (z-approx, 2-sided) : 0.004
+    t         : -2.85    p (Student-t, df=n-2) : 0.046
     Spearman rho (rank corr) : -0.886   (more honest at n=6)
 
   pre-May SiO2 fraction (step 6)   (expect POSITIVE slope)
     slope     : +0.154  per unit DOR  (SE 0.182)
     intercept : +0.149
     R^2       : 0.152
-    t         : +0.85    p (z-approx, 2-sided) : 0.398
+    t         : +0.85    p (Student-t, df=n-2) : 0.445
     Spearman rho (rank corr) : +0.600   (more honest at n=6)
 
   DJFM discharge fraction   (expect POSITIVE slope)
     slope     : +0.076  per unit DOR  (SE 0.080)
     intercept : +0.076
     R^2       : 0.185
-    t         : +0.95    p (z-approx, 2-sided) : 0.341
+    t         : +0.95    p (Student-t, df=n-2) : 0.395
     Spearman rho (rank corr) : +0.600   (more honest at n=6)
