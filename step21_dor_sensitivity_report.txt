@@ -1,0 +1,24 @@
+============================================================================
+STEP 21: DOR REGRESSION SENSITIVITY TO +/-30% PER-RIVER DOR NOISE
+1000 iterations, uniform multiplicative noise per river per draw
+============================================================================
+
+Main panel slope (no noise): -0.284
+Main panel R^2 (no noise):   0.586
+Main panel rho (no noise):   -0.800
+
+After +/-30% per-river DOR noise (1000 draws):
+  slope: median -0.262, 95% CI [-0.319, -0.221]
+  R^2  : median 0.545, 95% CI [0.450, 0.644]
+  rho  : median -0.786, 95% CI [-0.848, -0.718]
+  p    : median 0.000203, 95% CI [0.000021, 0.001197]
+
+  iterations with slope negative : 1000/1000
+  iterations with p < 0.01       : 1000/1000
+  iterations with p < 0.001      : 954/1000
+  iterations with rho <= -0.7    : 993/1000
+
+  Verdict: if 100% slope negative and 95%+ p < 0.01, the dose-
+  response is robust to DOR uncertainty at the +/-30% level, and
+  formal GRanD refinement of individual values would not change
+  the conclusion.
