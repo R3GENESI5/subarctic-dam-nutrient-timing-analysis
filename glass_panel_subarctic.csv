@@ -1,0 +1,21 @@
+river,network,shelf,status_apriori,n_dsi,n_winter_dsi,n_daily_Q,mean_annual_Q_km3,dsi_year_min,dsi_year_max,Q_year_min,Q_year_max
+Mackenzie,GRO,Beaufort,regulated,161,23,7115,302.74,2003,2021,2002,2021
+Yukon,GRO,Bering,control,130,19,7134,216.13,2003,2021,2002,2021
+KEMIJOKI ISOHAARA 14000,Finnish Environmental Institute,Bothnian Bay,regulated,331,60,16504,18.44,2000,2022,2000,2022
+Lulealven,Swedish Goverment,Bothnian Bay,regulated,152,51,4788,17.14,2010,2023,2010,2023
+Oulujoki 13000,Finnish Environmental Institute,Bothnian Bay,regulated,306,94,16504,8.72,2000,2022,2000,2022
+Iijoki Raasakan voimal,Finnish Environmental Institute,Bothnian Bay,regulated,338,67,16504,5.8,2000,2022,2000,2022
+Skellefte alv Kvistforsen,Swedish Goverment,Bothnian Bay,regulated,151,51,4788,5.42,2010,2023,2010,2023
+TORNIONJ KUKKOLA 14310,Finnish Environmental Institute,Bothnian Bay,control,339,60,16506,14.34,2000,2022,2000,2022
+Kalixalven,Swedish Goverment,Bothnian Bay,control,156,53,4788,10.45,2010,2023,2010,2023
+Pite alv Bolebyn,Swedish Goverment,Bothnian Bay,control,154,50,4788,5.56,2010,2023,2010,2023
+Angermanalven Solleftea,Swedish Goverment,Bothnian Sea,regulated,157,53,4788,16.14,2010,2023,2010,2023
+Ume alv Stornorrfors,Swedish Goverment,Bothnian Sea,regulated,154,53,4788,14.1,2010,2023,2010,2023
+Indalsalven Bergeforsen,Swedish Goverment,Bothnian Sea,regulated,156,52,4788,14.04,2010,2023,2010,2023
+Dalalven Alvkarleby,Swedish Goverment,Bothnian Sea,regulated,232,76,4788,11.3,2010,2023,2010,2023
+Ljusnan Ljusne Strommar,Swedish Goverment,Bothnian Sea,regulated,155,52,4788,7.5,2010,2023,2010,2023
+Kolyma,GRO,East Siberian,control,104,17,7070,106.13,2003,2021,2002,2022
+Kymij Huruksela 033 5600,Finnish Environmental Institute,Gulf of Finland,regulated,493,156,16506,9.3,2000,2022,2000,2022
+Yenisey,GRO,Kara,regulated,148,22,7148,600.33,2003,2021,2002,2022
+Ob,GRO,Kara,regulated,151,22,7167,419.97,2003,2021,2002,2022
+Lena,GRO,Laptev,control,151,19,7138,589.34,2003,2021,2002,2022

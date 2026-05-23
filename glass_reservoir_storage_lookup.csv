@@ -1,0 +1,21 @@
+river,storage_km3,mean_Q_km3yr,dor,source_notes
+Yenisey,391.7,623.1,0.629,Krasnoyarsk 73.3 + Sayano-Shushen 31.0 + Angara cascade 287.4 (Irkutsk Bratsk Ust-Ilimsk Boguchany); existing step11_dor
+Lena,35.9,547.5,0.066,Vilyuy reservoir on Vilyuy tributary; existing
+Mackenzie,74.0,289.2,0.256,W.A.C. Bennett / Williston on Peace tributary; existing
+Ob,58.8,406.8,0.145,Novosibirsk 8.8 + Bukhtarma 50.0 on Irtysh; existing
+Yukon,0.5,213.9,0.002,Whitehorse Rapids; existing
+Kolyma,15.1,106.3,0.142,Kolymskaya HPP; existing
+Lulealven,9.5,17.14,0.554,Akkajaure 5.9 + Stora Lulevatten/Skalka/Sitasjaure ~3.6 (Vattenfall cascade)
+Kalixalven,0.0,10.45,0.000,Pristine unregulated; Humborg canonical control
+Pite alv Bolebyn,0.5,5.56,0.090,Sikfors HPP + minor (mostly free-flowing)
+Skellefte alv Kvistforsen,2.5,5.42,0.461,Vattenfall cascade (Storjuktan Hornavan Rebnis)
+Angermanalven Solleftea,5.5,16.14,0.341,Holding reservoirs along regulated reach
+Indalsalven Bergeforsen,6.0,14.04,0.427,Heavily regulated; Stora Sjon + cascade reservoirs
+Ume alv Stornorrfors,4.0,14.10,0.284,Vattenfall cascade Stensele + Tasjon storage
+Dalalven Alvkarleby,3.5,11.30,0.310,Fortum regulated cascade
+Ljusnan Ljusne Strommar,3.0,7.50,0.400,Ljusne kraft regulated cascade
+TORNIONJ KUKKOLA 14310,0.0,14.34,0.000,Unregulated Sweden-Finland border river
+KEMIJOKI ISOHAARA 14000,3.6,18.44,0.195,Lokka 1.2 + Porttipahta 1.35 + Kemijarvi 1.0 (Kemijoki Oy)
+Oulujoki 13000,3.5,8.72,0.401,Oulujarvi regulated 1.8 km3 + cascade (Pohjolan Voima)
+Iijoki Raasakan voimal,1.0,5.80,0.172,Multiple smaller reservoirs on Iijoki
+Kymij Huruksela 033 5600,3.5,9.30,0.376,Paijanne is large regulated natural lake + cascade

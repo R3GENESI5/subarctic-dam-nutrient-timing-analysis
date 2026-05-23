@@ -1,0 +1,41 @@
+====================================================================================================
+GLASS EXPANSION -- STEP B1: SHELF-SPECIFIC SYNCHRONY INDEX (n=20 panel)
+====================================================================================================
+
+river                       network   shelf             status         DOR     pre  IN-BLOOM    post
+----------------------------------------------------------------------------------------------------
+Yenisey                     GRO       Kara              regulated    0.629   50.1%     17.3%   32.6%
+Lulealven                   SWE       Bothnian Bay      regulated    0.554   27.3%     24.7%   48.0%
+Skellefte alv Kvistforsen   SWE       Bothnian Bay      regulated    0.461   30.6%     25.0%   44.4%
+Indalsalven Bergeforsen     SWE       Bothnian Sea      regulated    0.427   28.3%     26.7%   45.0%
+Oulujoki 13000              FIN       Bothnian Bay      regulated    0.401   41.5%     18.7%   39.8%
+Ljusnan Ljusne Strommar     SWE       Bothnian Sea      regulated    0.400   28.3%     26.6%   45.1%
+Kymij Huruksela 033 5600    FIN       Gulf of Finland   regulated    0.376   36.8%     21.2%   42.1%
+Angermanalven Solleftea     SWE       Bothnian Sea      regulated    0.341   29.1%     25.6%   45.3%
+Dalalven Alvkarleby         SWE       Bothnian Sea      regulated    0.310   37.5%     19.8%   42.7%
+Ume alv Stornorrfors        SWE       Bothnian Sea      regulated    0.284   22.1%     28.8%   49.2%
+Mackenzie                   GRO       Beaufort          regulated    0.256   36.8%     29.0%   34.3%
+KEMIJOKI ISOHAARA 14000     FIN       Bothnian Bay      regulated    0.195   27.8%     32.0%   40.2%
+Iijoki Raasakan voimal      FIN       Bothnian Bay      regulated    0.172   24.1%     32.3%   43.6%
+Ob                          GRO       Kara              regulated    0.145   45.6%     19.9%   34.5%
+Kolyma                      GRO       East Siberian     control      0.142   29.9%     31.8%   38.3%
+Pite alv Bolebyn            SWE       Bothnian Bay      control      0.090   15.1%     37.7%   47.1%
+Lena                        GRO       Laptev            control      0.066   27.9%     32.3%   39.8%
+Yukon                       GRO       Bering            control      0.002   12.4%     32.1%   55.5%
+Kalixalven                  SWE       Bothnian Bay      control      0.000   11.3%     42.8%   45.9%
+TORNIONJ KUKKOLA 14310      FIN       Bothnian Bay      control      0.000   18.8%     38.0%   43.2%
+
+Apriori regulated vs control comparison:
+  regulated mean in-bloom : 24.82%  (n=14)
+  control   mean in-bloom : 35.80%  (n=6)
+  synchrony gap (reg - ctl): -10.97 pp
+  DOR >= 0.1: hi mean 25.3% (n=15)  vs  lo mean 36.6% (n=5)  gap = -11.30 pp
+  DOR >= 0.2: hi mean 23.9% (n=11)  vs  lo mean 33.2% (n=9)  gap = -9.28 pp
+  DOR >= 0.3: hi mean 22.8% (n=9)  vs  lo mean 32.4% (n=11)  gap = -9.58 pp
+
+ArcticGRO-only subset (for comparison with original n=6 paper):
+  regulated mean : 22.05%
+  control   mean : 32.07%
+  synchrony gap  : -10.02 pp
+  (vs original paper -9.2 pp -- difference reflects GlASS
+   DSi samples (~150 each) vs ArcticGRO ~85 samples per river)
