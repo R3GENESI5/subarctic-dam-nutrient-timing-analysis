@@ -225,15 +225,6 @@ The paper does not claim first observation of regulated-river winter-nutrient en
 
 ---
 
-## What this study does not claim
-
-- No teleconnection to the Great Atlantic Sargassum Belt. NADW transit is 500–1000 yr; a post-1970 dam signal cannot reach a 2011 bloom event.
-- No direct AMOC consequence is argued here. That is a separate line of work.
-- No causal attribution to any specific dam operating regime beyond the regulated-vs-unregulated contrast and the DOR dose-response.
-- The shelf-scale bloom-phenology shift implied by the thermal signature (step 13B) is flagged as a hypothesis testable with satellite ice-retreat data, not demonstrated here.
-
----
-
 ## Data source and citation
 
 Primary data are from the Arctic Great Rivers Observatory (ArcticGRO):
