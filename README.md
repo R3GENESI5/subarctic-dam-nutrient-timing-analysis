@@ -1,6 +1,8 @@
-# subarctic-dam-nutrient-timing
+# subarctic-dam-nutrient-timing-analysis
 
-Analysis pipeline reproducing the numerical results and figures of *Shahid (2026), "Hydroelectric Regulation Reduces Silica–Diatom Bloom Synchrony Across Twenty Subarctic River–Shelf Systems"* (EarthArXiv DOI: pending; Zenodo DOI for this repository: pending).
+[![DOI](https://zenodo.org/badge/1247562696.svg)](https://doi.org/10.5281/zenodo.20356090)
+
+Analysis pipeline reproducing the numerical results and figures of *Shahid (2026), "Hydroelectric Regulation Reduces Silica–Diatom Bloom Synchrony Across Twenty Subarctic River–Shelf Systems"* (EarthArXiv DOI: pending; this repository archived on Zenodo, concept DOI [10.5281/zenodo.20356090](https://doi.org/10.5281/zenodo.20356090), v1.0.0 version DOI [10.5281/zenodo.20356091](https://doi.org/10.5281/zenodo.20356091)).
 
 The repository reproduces every numerical result, table, and figure cited in the paper from two public data sources: the Arctic Great Rivers Observatory (ArcticGRO) and the Global Aggregation of Stream Silica (GlASS; Lehner et al. 2024 / Jankowski et al. 2025). A clone plus `pip install numpy pandas matplotlib scipy` and the script invocations listed below rebuilds the analysis end-to-end. **The manuscript prose lives separately on EarthArXiv; this repository contains only code, data, and figures.**
 
