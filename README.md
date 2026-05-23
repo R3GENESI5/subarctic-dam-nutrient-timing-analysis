@@ -67,10 +67,12 @@ python parse_arcticgro.py
 | 12 | `step12_dor_x_window.py` | Joint DOR × window robustness | §3.9 |
 | 13 | `step13_stoich_and_thermal_vs_dor.py` | Stoichiometry (A) and winter T (B) vs DOR | §4.3a (B only) |
 | 14 | `step14_freshet_vs_dor.py` | Freshet compression metrics vs DOR | not in manuscript |
-| 15 | `step15_storage_filling.py` | Yenisei storage-filling time trajectory | §3.10 |
+| 15 | `step15_storage_filling.py` | Yenisei storage-filling time trajectory + detrended r | §3.10 |
+| 16 | `step16_cq_stationarity.py` | C-Q rating stationarity split-period test | §3.3a |
+| 17 | `step17_winter_conc_ci.py` | Winter SiO2 concentration bootstrap CI | §3.3 (paragraph) |
 | — | `fig_yenisey_storage_tracking.py` | Headline figure 2 generator | §3.10 |
 
-Steps 9 and 14 were run for completeness but excluded from the manuscript per stated reasons in their report files; their outputs remain for transparency.
+Steps 9 and 14 were run for completeness but excluded from the manuscript per stated reasons in their report files; their outputs remain for transparency. Step 11 additionally produces `step11_dor_loo.csv` with leave-one-out cross-validation diagnostics referenced in §3.8.
 
 A one-page reference card with the data, method, and headline output of every step is at [`docs/analysis_summary.md`](docs/analysis_summary.md).
 
