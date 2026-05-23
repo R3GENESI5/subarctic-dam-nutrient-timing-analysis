@@ -96,8 +96,8 @@ Raw HTML sources are not tracked; re-fetch via `scripts/fetch_arcticgro.sh`.
 
 Running the pipeline produces:
 
-- 14 per-step CSVs (`step3_*.csv` through `step15_*.csv`, plus `step15_storage_filling_summary.csv`)
-- 15 per-step text reports (`step*_report.txt`)
+- 17 per-step CSVs (`step3_*.csv` through `step17_*.csv`, plus `step11_dor_loo.csv` for the leave-one-out diagnostics and `step15_storage_filling_summary.csv`)
+- 17 per-step text reports (`step*_report.txt`)
 - 2 figures (`step6_decoupling.png`, `fig_yenisey_storage_tracking.png`)
 - 1 rebuilt manuscript PDF and DOCX in `submission/`
 
