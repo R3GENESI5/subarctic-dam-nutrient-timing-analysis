@@ -1,0 +1,24 @@
+============================================================================
+PAPER 3 -- STEP 16: C-Q RATING STATIONARITY TEST
+Split SiO2 samples into 2003-2013 and 2014-2024, fit separate
+C-Q ratings, compare predicted DJFM/annual SiO2 load fraction.
+============================================================================
+
+river        n_early   n_late    early frac    late frac    diff (pp)
+----------------------------------------------------------------------------
+Yukon             41       55         13.8%        14.8%        +1.03
+Lena              41       46         10.4%         8.8%        -1.52
+Kolyma            39       46          5.4%         5.5%        +0.12
+Ob                42       46         28.8%        24.2%        -4.67
+Mackenzie         42       61         15.3%        15.6%        +0.32
+Yenisey           42       46         19.7%        19.2%        -0.46
+
+  mean absolute drift : 1.35 pp
+  mean signed drift   : -0.86 pp
+  paired t-test vs 0  : t = -1.03  p = 0.350  (n=6)
+
+  Interpretation:
+    |diff| < 2 pp per river and p > 0.05 -> stationarity defensible.
+    |diff| > 5 pp or significant p        -> material non-stationarity;
+                                              silica fractions need
+                                              an uncertainty band.
