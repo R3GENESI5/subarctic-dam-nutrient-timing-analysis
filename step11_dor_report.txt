@@ -34,3 +34,18 @@ Yenisey       0.629      17.7%     23.9%     11.4%
     R^2       : 0.185
     t         : +0.95    p (Student-t, df=n-2) : 0.395
     Spearman rho (rank corr) : +0.600   (more honest at n=6)
+
+--- LOO-CV (drop one river at a time) for in-bloom ~ DOR ---
+dropped         slope     R^2      rho  p (t,df=3)
+--------------------------------------------------
+Yukon          -0.222   0.607   -0.900       0.121
+Lena           -0.207   0.644   -0.900       0.102
+Kolyma         -0.225   0.664   -0.800       0.093
+Ob             -0.250   0.969   -0.900       0.002
+Mackenzie      -0.235   0.707   -0.900       0.075
+Yenisey        -0.234   0.236   -0.800       0.407
+
+  slope min/max across LOO: -0.250 / -0.207
+  R^2  min/max across LOO: 0.236 / 0.969
+  rho  min/max across LOO: -0.900 / -0.800
+  cells with slope still negative: 6/6

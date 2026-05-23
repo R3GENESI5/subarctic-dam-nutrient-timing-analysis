@@ -137,10 +137,36 @@ def main():
         w(f"    t         : {t:+.2f}    p (Student-t, df=n-2) : {p:.3f}")
         w(f"    Spearman rho (rank corr) : {rho:+.3f}   (more honest at n=6)")
 
+    # Leave-one-out cross-validation for the in-bloom regression
+    # Addresses the Yenisei-leverage critique: Yenisei (DOR 0.629) sits 2.5x
+    # further along the x-axis than any other point. With only n=6 the OLS
+    # is sensitive to its removal.
+    w("\n--- LOO-CV (drop one river at a time) for in-bloom ~ DOR ---")
+    w(f"{'dropped':<11}{'slope':>10}{'R^2':>8}{'rho':>9}{'p (t,df=3)':>12}")
+    w("-" * 50)
+    loo_rows = []
+    for drop_river in df["river"]:
+        sub = df[df["river"] != drop_river]
+        slope_l, b_l, r2_l, se_l, t_l, p_l = ols_with_stats(
+            sub["dor"], sub["sync"])
+        rho_l = spearman_rho(sub["dor"], sub["sync"])
+        w(f"{drop_river:<11}{slope_l:>+10.3f}{r2_l:>8.3f}"
+          f"{rho_l:>+9.3f}{p_l:>12.3f}")
+        loo_rows.append(dict(dropped=drop_river, slope=slope_l, r2=r2_l,
+                             rho=rho_l, p=p_l))
+    loo = pd.DataFrame(loo_rows)
+    w(f"\n  slope min/max across LOO: {loo['slope'].min():+.3f} / "
+      f"{loo['slope'].max():+.3f}")
+    w(f"  R^2  min/max across LOO: {loo['r2'].min():.3f} / {loo['r2'].max():.3f}")
+    w(f"  rho  min/max across LOO: {loo['rho'].min():+.3f} / "
+      f"{loo['rho'].max():+.3f}")
+    w(f"  cells with slope still negative: {(loo['slope'] < 0).sum()}/6")
+
     report = "\n".join(lines)
     print(report)
     (ROOT / "step11_dor_report.txt").write_text(report, encoding="utf-8")
     df.to_csv(ROOT / "step11_dor.csv", index=False)
+    loo.to_csv(ROOT / "step11_dor_loo.csv", index=False)
 
 
 if __name__ == "__main__":
