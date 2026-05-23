@@ -129,6 +129,27 @@ def main():
         r_raw, n_raw = pearson(storage_reg.values, rf.loc[years_common].values)
         r_diff, n_diff = pearson(storage_diff.values, diff.values)
 
+        # Detrended correlation: remove linear time trend from both series
+        # before correlating. Addresses the "two monotone series correlate"
+        # critique by isolating year-to-year variability shared between
+        # storage curve and winter Q response.
+        def _detrend(x, t):
+            t = np.asarray(t, float)
+            x = np.asarray(x, float)
+            mask = np.isfinite(x) & np.isfinite(t)
+            if mask.sum() < 3:
+                return x
+            slope_t, intercept_t = np.polyfit(t[mask], x[mask], 1)
+            return x - (slope_t * t + intercept_t)
+
+        years_arr = np.array(years_common, float)
+        diff_dt = _detrend(diff.values, years_arr)
+        storage_diff_dt = _detrend(storage_diff.values, years_arr)
+        r_diff_dt, _ = pearson(storage_diff_dt, diff_dt)
+        rf_dt = _detrend(rf.loc[years_common].values, years_arr)
+        storage_reg_dt = _detrend(storage_reg.values, years_arr)
+        r_raw_dt, _ = pearson(storage_reg_dt, rf_dt)
+
         # decadal means to make the pattern visible
         decades = sorted(set((y // 10) * 10 for y in years_common))
         dec_storage = [storage_diff[(storage_diff.index >= d)
@@ -147,6 +168,11 @@ def main():
           f"r = {r_raw:+.3f}  (n={n_raw})")
         w(f"    ({reg} - {ctl}) winter-Q ~ ({reg} - {ctl}) storage  : "
           f"r = {r_diff:+.3f}  (n={n_diff})  <-- climate-corrected")
+        w(f"  Detrended Pearson r (linear time trend removed from both series):")
+        w(f"    {reg} winter-Q frac     ~ {reg} cumulative storage  : "
+          f"r = {r_raw_dt:+.3f}")
+        w(f"    ({reg} - {ctl}) winter-Q ~ ({reg} - {ctl}) storage  : "
+          f"r = {r_diff_dt:+.3f}  <-- detrended climate-corrected")
 
         w(f"\n  Decadal means (climate-corrected):")
         w(f"  {'decade':>8}{'storage diff (km3)':>22}{'winter Q diff (pp)':>22}")
@@ -157,6 +183,8 @@ def main():
             regulated=reg, control=ctl,
             years_start=years_common[0], years_end=years_common[-1], n=n_diff,
             r_raw=r_raw, r_climate_corrected=r_diff,
+            r_raw_detrended=r_raw_dt,
+            r_climate_corrected_detrended=r_diff_dt,
         ))
         for y in years_common:
             trajectory_rows.append(dict(

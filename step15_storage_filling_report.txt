@@ -11,6 +11,9 @@ cumulative basin-storage curve year by year?
   Pearson r:
     Yenisey winter-Q frac     ~ Yenisey cumulative storage  : r = +0.897  (n=73)
     (Yenisey - Lena) winter-Q ~ (Yenisey - Lena) storage  : r = +0.823  (n=73)  <-- climate-corrected
+  Detrended Pearson r (linear time trend removed from both series):
+    Yenisey winter-Q frac     ~ Yenisey cumulative storage  : r = +0.439
+    (Yenisey - Lena) winter-Q ~ (Yenisey - Lena) storage  : r = +0.382  <-- detrended climate-corrected
 
   Decadal means (climate-corrected):
     decade    storage diff (km3)    winter Q diff (pp)
@@ -32,6 +35,9 @@ cumulative basin-storage curve year by year?
   Pearson r:
     Ob winter-Q frac     ~ Ob cumulative storage  : r = +0.491  (n=86)
     (Ob - Lena) winter-Q ~ (Ob - Lena) storage  : r = +0.149  (n=86)  <-- climate-corrected
+  Detrended Pearson r (linear time trend removed from both series):
+    Ob winter-Q frac     ~ Ob cumulative storage  : r = +0.101
+    (Ob - Lena) winter-Q ~ (Ob - Lena) storage  : r = +0.120  <-- detrended climate-corrected
 
   Decadal means (climate-corrected):
     decade    storage diff (km3)    winter Q diff (pp)
@@ -53,6 +59,9 @@ cumulative basin-storage curve year by year?
   Pearson r:
     Mackenzie winter-Q frac     ~ Mackenzie cumulative storage  : r = +nan  (n=44)
     (Mackenzie - Yukon) winter-Q ~ (Mackenzie - Yukon) storage  : r = +nan  (n=44)  <-- climate-corrected
+  Detrended Pearson r (linear time trend removed from both series):
+    Mackenzie winter-Q frac     ~ Mackenzie cumulative storage  : r = -0.035
+    (Mackenzie - Yukon) winter-Q ~ (Mackenzie - Yukon) storage  : r = +nan  <-- detrended climate-corrected
 
   Decadal means (climate-corrected):
     decade    storage diff (km3)    winter Q diff (pp)
@@ -70,6 +79,9 @@ cumulative basin-storage curve year by year?
   Pearson r:
     Kolyma winter-Q frac     ~ Kolyma cumulative storage  : r = +0.266  (n=35)
     (Kolyma - Yukon) winter-Q ~ (Kolyma - Yukon) storage  : r = +0.190  (n=35)  <-- climate-corrected
+  Detrended Pearson r (linear time trend removed from both series):
+    Kolyma winter-Q frac     ~ Kolyma cumulative storage  : r = +0.161
+    (Kolyma - Yukon) winter-Q ~ (Kolyma - Yukon) storage  : r = +0.212  <-- detrended climate-corrected
 
   Decadal means (climate-corrected):
     decade    storage diff (km3)    winter Q diff (pp)
